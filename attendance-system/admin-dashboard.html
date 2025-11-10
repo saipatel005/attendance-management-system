@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+
+<body class="bg-gray-50 p-8">
+  <div class="max-w-5xl mx-auto bg-white p-6 rounded-xl shadow">
+    <h1 class="text-3xl font-bold text-indigo-700 mb-4">📊 Admin Dashboard</h1>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h2 class="text-xl font-semibold mb-2 text-green-700">Upload Student Excel</h2>
+        <input id="student-excel" type="file" accept=".xlsx" class="border p-2 rounded w-full" />
+        <button id="upload-student" class="mt-2 bg-green-600 text-white p-2 rounded w-full hover:bg-green-700">
+          Upload Students
+        </button>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-semibold mb-2 text-blue-700">Upload Faculty Excel</h2>
+        <input id="faculty-excel" type="file" accept=".xlsx" class="border p-2 rounded w-full" />
+        <button id="upload-faculty" class="mt-2 bg-blue-600 text-white p-2 rounded w-full hover:bg-blue-700">
+          Upload Faculty
+        </button>
+      </div>
+    </div>
+
+    <p id="status" class="mt-6 text-sm text-gray-600"></p>
+  </div>
+
+  <script type="module" src="./admin-dashboard.js"></script>
+</body>
+</html>
